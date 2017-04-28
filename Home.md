@@ -1,1 +1,1 @@
-Welcome to the sstc01 wiki!
+WELL COME SIR SAJJAD TUITION CENTRE
